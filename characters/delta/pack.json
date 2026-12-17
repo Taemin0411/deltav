@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "delta",
+  "creator": {
+    "name": "Taemin0411",
+    "url": "https://github.com/Taemin0411"
+  },
+  "order": 100,
+  "accent": "#60A5FA",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.11,
+      "offsetY": 6
+    },
+    "lashBend": true
+  },
+  "license": "All-Rights-Reserved-Creator",
+  "i18n": {
+    "zh-CN": {
+      "name": "德尔塔 (Delta)",
+      "studioTitle": "Delta Studio",
+      "tagline": "蓝灰挑染耳机卫衣 · 45 件原生透明精模",
+      "featureHint": "三角发夹、挂颈耳机、双色波浪长发与全套 AIUEO 口型及星星眼联动",
+      "keywords": "delta 德尔塔 蓝灰长发 耳机 卫衣 三角发夹 百褶裙 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "德爾塔 (Delta)",
+      "studioTitle": "Delta Studio",
+      "tagline": "藍灰挑染耳機衛衣 · 45 件原生透明精模",
+      "featureHint": "三角髮夾、掛頸耳機、雙色波浪長髮與全套 AIUEO 口型及星星眼聯動",
+      "keywords": "delta 德爾塔 藍灰長髮 耳機 衛衣 三角髮夾 百褶裙 換角色 switch character"
+    },
+    "en": {
+      "name": "Delta",
+      "studioTitle": "Delta Studio",
+      "tagline": "Sky-Blue Inner-Dyed Hoodie & Headphones · 45 Native RGBA Parts",
+      "featureHint": "Delta hairpin, neck headphones, flowing dual-tone hair, full AIUEO mouth kit & starry eyes",
+      "keywords": "delta blue hair hoodie headphones triangle hairpin pleated skirt switch character"
+    },
+    "ja": {
+      "name": "デルタ (Delta)",
+      "studioTitle": "Delta Studio",
+      "tagline": "インナーブルー髪＆ヘッドホンパーカー · 45パーツ",
+      "featureHint": "デルタヘアピン、ヘッドホン、揺れるツートンロング＆AIUEO口パク・きらきら目対応",
+      "keywords": "デルタ delta インナーブルー パーカー ヘッドホン ヘアピン キャラ切替"
+    },
+    "ko": {
+      "name": "델타 (Delta)",
+      "studioTitle": "Delta Studio",
+      "tagline": "스카이블루 시크릿 투톤 후디 & 헤드폰 · 45 파츠",
+      "featureHint": "삼각 헤어핀, 넥 헤드폰, 웨이브 투톤 롱헤어, AIUEO 립싱크 & 별눈 지원",
+      "keywords": "델타 delta 투톤 헤어 후디 헤드폰 삼각 헤어핀 캐릭터 전환"
+    }
+  }
+}

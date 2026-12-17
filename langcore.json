@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "德尔塔 (Delta) Live2D 角色包",
+    "zh-TW": "德爾塔 (Delta) Live2D 角色包",
+    "en": "Delta Live2D Character Pack",
+    "ja": "デルタ (Delta) Live2D キャラクターパック",
+    "ko": "델타 (Delta) Live2D 캐릭터 팩"
+  },
+  "description": "Zero-deploy 45-part native RGBA Live2D character package for Delta in LangCore Live2D Studio.",
+  "author": "Taemin0411",
+  "license": "All-Rights-Reserved-Creator",
+  "characters": [
+    {
+      "id": "delta",
+      "pack": "characters/delta/pack.json"
+    }
+  ]
+}
